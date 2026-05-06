@@ -21,6 +21,9 @@ Route::view('/register', 'auth.register')
     ->middleware('guest')
     ->name('register');
 
+Route::post('/register', Register::class)
+    ->middleware('guest');
+
 // Login routes
 Route::view('/login', 'auth.login')
     ->middleware('guest')
